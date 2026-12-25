@@ -2,6 +2,23 @@
 
 A 2D side-scrolling shooter and trivia game built with Python and Pygame, bundled with a companion tile-based level editor for creating CSV levels.
 
+![Military Quiz Game gameplay](./screenshots/gameplay.png)
+
+## Screenshots
+
+### Timed Quiz Overlay
+Triggered when an enemy is defeated — gameplay pauses until you answer (`1`–`4`) or the timer runs out.
+
+![Timed Quiz Overlay](./screenshots/quiz.png)
+
+### Main Menu
+![Main Menu](./screenshots/menu.png)
+
+### Companion Tile Level Editor
+Built-in Pygame editor (`LevelEditor-main/`) for painting tiles, placing enemies/pickups, and saving/loading CSV levels.
+
+![Level Editor](./screenshots/level-editor.png)
+
 ## Features
 
 - **2D Platformer & Shooter Combat:** Run, jump, shoot, and throw grenades across 4 tile-based levels with gravity, velocity, and collision handling.
